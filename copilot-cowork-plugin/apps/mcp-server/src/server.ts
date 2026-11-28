@@ -1,10 +1,10 @@
-import express, { json } from "express";
+import express, { json, type Express } from "express";
 import { jsonRpcHandler, JsonRpcRequest } from "./utils/jsonRpc";
 import { env } from "./config/env";
 import { logger } from "./middleware/logger";
 import { errorHandler } from "./middleware/errorHandler";
 
-export function createServer() {
+export function createServer(): Express {
   const app = express();
   app.use(json());
   app.use(logger);
