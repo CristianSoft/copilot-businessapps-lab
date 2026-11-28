@@ -1,0 +1,15 @@
+{
+  "name": "pdf-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Builds the consolidated PDF edition of this repository (Markdown + Mermaid).",
+  "author": "Engineer Verduga",
+  "scripts": {
+    "build": "node build-pdf.cjs pdf.config.json"
+  },
+  "dependencies": {
+    "marked": "^12.0.2",
+    "mermaid": "^11.4.1",
+    "puppeteer-core": "^23.10.0"
+  }
+}

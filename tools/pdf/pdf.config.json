@@ -1,0 +1,9 @@
+{
+  "title": "Copilot & Business Apps Lab",
+  "subtitle": "Hands-on experiments with Copilot, AI agents and generative AI for Dynamics 365 and Power Platform, featuring the Mini Agent Factory.",
+  "label": "Lab · Technical Documentation",
+  "repository": "github.com/CristianSoft/copilot-businessapps-lab",
+  "version": "1.0.0",
+  "output": "pdf/copilot-businessapps-lab.pdf",
+  "sources": ["README.md", "docs", "technical", "code/mini-agent-factory/README.md", "code/mini-agent-factory/examples/T-1001-contoso", "copilot-cowork-plugin/README.md", "copilot-cowork-plugin/skills/contract-analysis"]
+}
