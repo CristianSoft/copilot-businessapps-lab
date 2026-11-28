@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-agent-factory"
+version = "1.0.0"
+description = "A small agentic engineering factory for Dynamics 365 / Power Platform delivery with a human approval gate."
+authors = [{ name = "Engineer Verduga" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+foundry = ["openai>=1.40", "azure-identity>=1.17"]
+mcp = ["mcp[cli]>=1.10,<2"]   # v1 API (FastMCP); v2 renamed it to MCPServer
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["factory"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

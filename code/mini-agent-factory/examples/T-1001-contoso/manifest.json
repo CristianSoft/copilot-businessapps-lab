@@ -1,0 +1,38 @@
+{
+  "run_id": "run-20261128-010222-61a603",
+  "client": "contoso",
+  "ticket": "T-1001",
+  "approved_by": "Engineer Verduga",
+  "released_at": "2026-11-28T01:02:23+00:00",
+  "cost_usd": 0.005327,
+  "files": [
+    {
+      "path": "01-requirements.md",
+      "sha256": "99ee34d629dff291204088f6ff8c8773db004d2860bd157d8119ac54e9fdad6e"
+    },
+    {
+      "path": "02-architecture.md",
+      "sha256": "1198ad7691341b87a938d1b8ec4c7ebb7a949fc21a532de2d7035302cd168b0c"
+    },
+    {
+      "path": "03-solution/tables.json",
+      "sha256": "9a2d1fce355fcfb8455a353b1b20ea1151943a9cd6a586a76aecf1d33b3f882c"
+    },
+    {
+      "path": "03-solution/WarrantyClaimValidationPlugin.cs",
+      "sha256": "5a30a53370c618e4b559bab6b6c270a6663aa18e30b6aba402ee4a6ae49b8f77"
+    },
+    {
+      "path": "04-test-plan.md",
+      "sha256": "d69f06d0861bce7ccf8faeefd124520af2551c8e824fd6f6407c52ae1d8c1fe7"
+    },
+    {
+      "path": "05-compliance.md",
+      "sha256": "15756f4664be66abf46ce48278987b25f55c06bc60961cd8c7bc15cdc6e0240b"
+    },
+    {
+      "path": "06-release-notes.md",
+      "sha256": "54cb25e8895587a32e237530bd1d7e47c96231284c10f0d3776818097606479d"
+    }
+  ]
+}

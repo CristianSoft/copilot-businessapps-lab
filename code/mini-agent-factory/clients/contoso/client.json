@@ -1,0 +1,13 @@
+{
+  "name": "Contoso Field Services",
+  "budget_usd": 2.0,
+  "allowed_providers": ["mock", "foundry"],
+  "publisher_prefix": "ctso",
+  "standards": [
+    "Business logic that must always hold is implemented server-side (plug-in or custom API).",
+    "All tables and columns use the publisher prefix ctso_.",
+    "Every user story has testable acceptance criteria and at least one negative test.",
+    "No secrets in code: use environment variables backed by Azure Key Vault."
+  ],
+  "prohibited_terms": ["fabrikam", "frbk_"]
+}

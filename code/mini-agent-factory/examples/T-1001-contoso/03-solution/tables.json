@@ -1,0 +1,54 @@
+[
+  {
+    "schema_name": "ctso_warrantyclaim",
+    "display_name": "Warranty Claim",
+    "columns": [
+      {
+        "name": "ctso_name",
+        "type": "Text",
+        "required": true
+      },
+      {
+        "name": "ctso_status",
+        "type": "Choice",
+        "required": true
+      },
+      {
+        "name": "ctso_owner",
+        "type": "Text",
+        "required": false
+      },
+      {
+        "name": "ctso_createdon",
+        "type": "Text",
+        "required": false
+      }
+    ]
+  },
+  {
+    "schema_name": "ctso_productregistration",
+    "display_name": "Product Registration",
+    "columns": [
+      {
+        "name": "ctso_name",
+        "type": "Text",
+        "required": true
+      },
+      {
+        "name": "ctso_status",
+        "type": "Choice",
+        "required": true
+      },
+      {
+        "name": "ctso_owner",
+        "type": "Text",
+        "required": false
+      },
+      {
+        "name": "ctso_createdon",
+        "type": "Text",
+        "required": false
+      }
+    ]
+  }
+]

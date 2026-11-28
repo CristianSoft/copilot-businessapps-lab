@@ -1,0 +1,12 @@
+{
+  "name": "Fabrikam Financial",
+  "budget_usd": 1.0,
+  "allowed_providers": ["mock"],
+  "publisher_prefix": "frbk",
+  "standards": [
+    "Regulated industry: every change requires a compliance review with no HIGH findings.",
+    "Tables and columns use the publisher prefix frbk_.",
+    "Personal data columns must be covered by column security."
+  ],
+  "prohibited_terms": ["contoso", "ctso_"]
+}
