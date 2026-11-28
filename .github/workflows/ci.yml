@@ -1,0 +1,48 @@
+# CI for the lab: tests the Mini Agent Factory and builds the Copilot Cowork plugin.
+# Author: Engineer Verduga
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  mini-agent-factory:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: code/mini-agent-factory
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .[dev,mcp]
+      - run: pytest -q
+      - name: Smoke test (offline run with auto-approve)
+        env:
+          FACTORY_ROOT: ${{ runner.temp }}/factory
+        run: |
+          mkdir -p "$FACTORY_ROOT" && cp -r clients "$FACTORY_ROOT/"
+          python -m factory run --client contoso --ticket tickets/T-1001-warranty-claims.md --auto-approve
+          python -m factory audit --client contoso --verify
+
+  cowork-plugin:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: copilot-cowork-plugin
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pnpm install --no-frozen-lockfile
+      - run: pnpm validate-manifest
+      - run: pnpm build
+      - run: pnpm test
